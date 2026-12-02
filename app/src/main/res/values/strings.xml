@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Folder Wallpaper</string>
+    <string name="wallpaper_description">Slideshow wallpaper from your chosen folders</string>
+    <string name="pick_folders">Choose folders</string>
+    <string name="add_folder">Add folder</string>
+    <string name="remove_folder">Remove</string>
+    <string name="no_folders">No folders chosen yet</string>
+    <string name="include_subfolders">Include subfolders</string>
+    <string name="set_wallpaper">Set as live wallpaper</string>
+    <string name="interval">Change every (seconds)</string>
+    <string name="transition_speed">Transition speed (ms)</string>
+    <string name="shuffle">Shuffle</string>
+    <string name="scale_mode">Scale mode</string>
+    <string name="scale_fit">Fit</string>
+    <string name="scale_crop">Crop to fill</string>
+    <string name="white_background">White background (default black)</string>
+    <string name="random_transitions">Random transition</string>
+    <string name="transitions_on">Enabled transitions</string>
+    <string name="lock_photo">Change lock screen photo when the screen turns on</string>
+    <string name="lock_screen_note">The animated wallpaper plays on the home screen. The lock screen can't animate, so it shows a still photo from your folders instead (if the option above is on).</string>
+</resources>
